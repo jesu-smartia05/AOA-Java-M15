@@ -1,6 +1,6 @@
 # EX 5D Flower Planting.
 
-### Developed By: Jesu Smartia a
+### Developed By: Jesu Smartia A
 
 ### Register Number: 212223110016
 
